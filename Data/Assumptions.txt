@@ -1,0 +1,32 @@
+
+The below are the assumption of the columns made about the data
+
+Column Name	Description
+ORDERNUMBER	Unique identifier for each customer order.
+QUANTITYORDERED	Number of product units ordered.
+PRICEEACH	Price per unit of the product.
+ORDERLINENUMBER	Line number of the product in the specific order (used when multiple products are ordered).
+SALES	Total sales amount for the line item (calculated as QUANTITYORDERED * PRICEEACH).
+ORDERDATE	Date on which the order was placed.
+STATUS	Current status of the order (e.g., Shipped, Cancelled, In Process).
+QTR_ID	Fiscal quarter identifier for the order date.
+MONTH_ID	Month identifier (numeric) for the order date.
+YEAR_ID	Year identifier for the order date.
+PRODUCTLINE	Category or line of products (e.g., Classic Cars, Motorcycles).
+MSRP	Manufacturer’s Suggested Retail Price for the product.
+PRODUCTCODE	Unique code identifying the product.
+CUSTOMERNAME	Name of the customer or organization placing the order.
+PHONE	Customer’s contact phone number.
+ADDRESSLINE1	Primary address of the customer.
+ADDRESSLINE2	Secondary address line (optional).
+CITY	City of the customer’s address.
+STATE	State or region of the customer’s address.
+POSTALCODE	Postal or ZIP code of the customer’s address.
+COUNTRY	Country of the customer.
+TERRITORY	Sales or business territory assigned to the customer.
+CONTACTLASTNAME	Last name of the customer’s contact person.
+CONTACTFIRSTNAME	First name of the customer’s contact person.
+DEALSIZE	Size category of the deal (e.g., Small, Medium, Large).
+
+*Assumed Customer name as Unique
+*Upon exploring the dataset, I assumed that the data represents a Toy shop that sells model or collectible vehicle toys.This assumption is based on the product names and categories found within the data (e.g., Classic Cars, Motorcycles, Trucks, Planes), as well as the moderate price ranges typical of toy or hobby products rather than real vehicles.
